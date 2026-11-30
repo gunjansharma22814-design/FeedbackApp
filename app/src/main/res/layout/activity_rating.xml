@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Step 3 of 3: Rating and Comments"
+            android:textSize="20sp" android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Rate us" />
+        <RatingBar android:id="@+id/ratingBar"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:numStars="5" android:stepSize="0.5" />
+
+        <androidx.appcompat.widget.SwitchCompat android:id="@+id/swRecommend"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Would you recommend us?" />
+
+        <EditText android:id="@+id/etComments"
+            android:layout_width="match_parent" android:layout_height="120dp"
+            android:layout_marginTop="16dp" android:gravity="top"
+            android:hint="Additional comments" android:inputType="textMultiLine" />
+
+        <Button android:id="@+id/btnSubmit"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Submit Feedback" />
+    </LinearLayout>
+</ScrollView>
